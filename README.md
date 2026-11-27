@@ -4,9 +4,7 @@ Aplicación web hecha con **Vue 3 + Vite** que permite explorar Pokémon, buscar
 
 ## Integrantes
 
-- _Nombre Apellido_ – _Legajo_
-- _Nombre Apellido_ – _Legajo_
-- _Nombre Apellido_ – _Legajo_
+- Juan Ignacio Arno
 
 ## Tema y API
 
