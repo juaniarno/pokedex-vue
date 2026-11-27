@@ -98,7 +98,7 @@ firebase deploy --only hosting
 
 ## URL pública (Firebase Hosting)
 
-🔗 **https://TU-PROYECTO.web.app**
+🔗 **https://pokedex-vue-b30cb.web.app**
 
 ## Capturas
 
